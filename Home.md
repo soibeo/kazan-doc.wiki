@@ -1,3 +1,3 @@
 Welcome to the kazan-doc wiki!
 
-[test](/hướng-dẫn-sử-dụng)
+[Hướng dẫn sử dụng](soibeo/kazan-doc/wiki/hướng-dẫn-sử-dụng)
