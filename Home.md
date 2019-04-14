@@ -1,3 +1,3 @@
 Welcome to the kazan-doc wiki!
 
-[test](123)
+[test](/hướng-dẫn-sử-dụng)
