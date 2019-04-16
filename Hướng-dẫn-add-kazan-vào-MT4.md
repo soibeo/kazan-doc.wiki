@@ -2,7 +2,7 @@ Sau khi cài đặt xong, bạn có thể bắt đầu add kazan vào mt4 để 
 
 Trước khi add kazan vào. Bạn cần bật chế độ "Automated Trading".   
 Hướng dẫn bật chế độ "Automated Trading" tại link dưới đây:    
-[Hướng dẫn bật auto trade](wiki/Allow-Automated-Trading)    
+[Hướng dẫn bật auto trade](Allow-Automated-Trading)    
 
 Sau khi bật auto trade thành công. Bạn click chuột phải vào Expert/kazan chọn "Attach to chart" để add kazan vào và bắt đầu sử dụng     
 ![Attach to chart](https://i.imgur.com/KeAEGLC.png)
