@@ -2,19 +2,16 @@
 
 Những config cần điều chỉnh:
 
-enum e_corner{
-   LEFT = CORNER_LEFT_LOWER,
-   RIGHT = CORNER_RIGHT_LOWER,
-};
-input e_corner corner = RIGHT;
-input int lengthButton = 60;
-input int highButton = 30;
-input int gapLength = 3;
-input int fontSize = 8;
-input color color1 = clrRed;
-input color color2 = clrBlue;
-input color color3 = clrGreen;
-input color colorVolume = clrWhite;
-input color colorTextButton = clrYellow;
-input color colorText = clrBlue;
-input color colorTextBox = clrPeachPuff;
+corner = RIGHT             // Kazan sẽ hiển thị bên trái hoặc bên phải màn hình trading           
+lengthButton = 60          // Độ dài của nút hiển thị        
+highButton = 30            // Độ cao của nút hiển thị        
+gapLength = 3              // Khoảng trống giữa các nút        
+fontSize = 8               // Độ lớn của chữ        
+color1 = clrRed            // Màu của action sell, turn off....        
+color2 = clrBlue           // Màu của action buy, turn on...        
+color3 = clrGreen          // Màu trung tính        
+colorVolume = clrWhite     // Màu volume         
+colorTextButton = clrYellow// Màu chữ trong button      
+colorText = clrBlue        // Màu text hiển thị trên nền        
+colorTextBox = clrPeachPuff// Màu text box              
+
