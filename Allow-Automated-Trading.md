@@ -19,5 +19,5 @@ Thông thường khi bạn add EA vào ở chế độ  đang bật auto trade c
 Chuyển qua tab common chọn "allow live trading" và nhấn ok     
 ![ảnh 3](https://i.imgur.com/Kl3Kb70.png)
 
-
+[Hướng dẫn add kazan vào mt4](Hướng-dẫn-add-kazan-vào-MT4)
 [Hướng dẫn sử dụng](hướng-dẫn-sử-dụng)
