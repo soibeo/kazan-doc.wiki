@@ -8,5 +8,7 @@ Sau khi bật auto trade thành công. Bạn click chuột phải vào Expert/ka
 ![Attach to chart](https://i.imgur.com/KeAEGLC.png)
 **Note: ** Sau khi cài đặt xong nếu không thấy kazan ở thư mục Expert, bạn có thể chọn refresh để update lại thư mục Expert. 
 
-Sau khi add kazan thành công. Bạn cần cài đặt những   
-[Hướng dẫn sử dụng](wiki/hướng-dẫn-sử-dụng)   
+
+
+Sau khi add kazan thành công. Bạn cần chỉnh những config như ở dưới đây
+[Hướng dẫn sử dụng](Add-config)   
