@@ -1,14 +1,13 @@
 
 Ý tương kazan được tạo ra từ 3 nền tảng cơ bản trong trading:     
 - Phân tích cơ bản:           
- - Hiển thị tin tức cơ bản từ forexfactory     
-- Phân tích kỹ thuật:            
- - Turn on/off scale fix     
- - Dự đoán điểm take profit     
+ *  [Hiển thị tin tức cơ bản từ forexfactory](Tin-tức-từ-forex-factory)
+- Phân tích kỹ thuật:    
+ *  [Alert](Alert)        
+ * [Turn on/off scale fix](Turn-on-off-scale-fix)            
+ * [Show Risk Reward](Show-RR)     
 - Quản trị vốn:   
- -
+  *  Vào lệnh
+ * Spread order
 
-Ngoài ra kazan còn support việc tương tác tôi ưu qua những tính năg     
-- Tương tác     
-- Alert bằng giọng nói và telegram     
-  
+Ngoài ra kazan còn support việc tương tác tới những user khác, chi tiết tại đây
