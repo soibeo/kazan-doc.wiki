@@ -4,10 +4,10 @@ Chọn "Tool" ==> "Option" ==> "Expert Adviser" ==> Chọn allow webrequest và 
 
 ![Allow web request](https://i.imgur.com/M8qafR5.png)
 
-https://cdn-nfs.faireconomy.media/
-https://www.forexfactory.com/
-http://api.kazantrading.com
-https://api.imgur.com
+https://cdn-nfs.faireconomy.media/     
+https://www.forexfactory.com/          
+http://api.kazantrading.com      
+https://api.imgur.com      
 
 
 
