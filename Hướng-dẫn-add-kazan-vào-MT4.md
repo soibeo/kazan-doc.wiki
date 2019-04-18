@@ -11,4 +11,6 @@ Sau khi bật auto trade thành công. Bạn click chuột phải vào Expert/ka
 
 
 Sau khi add kazan thành công. Bạn cần chỉnh những config như ở dưới đây    
-[Thêm config](Add-config)   
+[Thêm config](Add-config)      
+[Phím tắt trong kazan](Phím-tắt-trong-kazan)      
+[Show symbol](Show-symbol)      
