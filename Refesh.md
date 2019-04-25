@@ -1,1 +1,2 @@
-Refesh
+Kazan được lập trình dựa trên nền tảng của mt4 .    
+Nền tảng này sẽ chạy mỗi lần khi tick-data được gọi mới, đôi khi tick-data này load ko kịp thời, bạn có thể chạy tự động load lại khi nhấn phím CTR+5
