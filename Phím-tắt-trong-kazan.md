@@ -2,7 +2,7 @@ Các phím tắt trong kazan:
 
 CTR+Q: [Scale fix](Scale-fix)     
 CTR+1: [Show version](Show-version)              
-CTR+2: [Alert](Scale-fix)             
+CTR+2: [Alert](Alert)             
 CTR+3: [Show list group](show-list-group)             
 CTR+4: [Review lệnh](review-order)      
 CTR+5: [Refresh Kazan](Refesh)         
