@@ -1,7 +1,6 @@
 Kazan sẽ load tin tức từ forex factory trong thời gian quy đinh.      
 Việc này giúp giảm thiểu thời gian phải check ở forexfactory cho trader    
-Tính năng lấy tin tức từ forexfactory có những điều chỉnh như sau:
-Để thay đổi vào config của EA để chỉnh nhưng config
+Tính năng lấy tin tức từ forexfactory có những điều chỉnh như sau:     
 
 | Config             | Description                         |
 |--------------------|-------------------------------------|
