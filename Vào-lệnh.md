@@ -3,6 +3,9 @@
 | entry_mode         | Cách vào lệnh. Chúng tôi cung cấp 2 hình thức vào lệnh theo RECTANGLE hoặc theo LINE                                                     |
 | splitOrder         | Khi chạy tới showPartial sẽ đóng partialPart % order. Phần này có thể thay đổi ở ngoài giao diện                                         |
 
+Để có thể vào lệnh bạn cần nhấn vào phím "<|>" để chuyển đổi giữa 2 chế độ từ tương tác qua vào lệnh. Khi nhấn vào kazan sẽ hiển thị như sau:     
+
+![vào lệnh](https://i.imgur.com/FaQqY0A.png)
 
 Để vào lệnh chúng tôi cung cấp 2 chế độ vào lệnh là vào lệnh theo hình chữ nhật và theo đường line:      
 Chi tiết cách vào lệnh ở dưới đây      
