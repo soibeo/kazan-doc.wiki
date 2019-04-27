@@ -13,7 +13,8 @@ Các phím chức năng:
 **PD**: Sử dụng để chuyển chế độ vào lệnh       
 - PD: Pending order      
 - MK: Market      
-- S-L: Stop limmit
+- S-L: Stop limmit               
+
 **BUY**: Nhấn để vào lệnh buy            
 **SELL**: Nhấn để vào lệnh sell            
 **EXPIRE**: Get thời gian đóng lệnh chờ. Việc set thơi gian đóng lệnh chờ cho order đôi trong mt4 đôi khi tương đối khó khăn. Kazan đã support cho bạn bằng cách vẽ một đường line dọc(VLINE) và nhấn expire, kazan sẽ get thời gian của đường line này và điền vào ô expire date ở bên cạnh. Nếu ko chọn lại thời gian này, kazan sẽ hiểu bạn ko muốn set chức năng này, bạn không cần phải xóa thời gian expire time đi              
