@@ -6,8 +6,7 @@
 
 **Phân tích kỹ thuật:**   
  *  [Alert](Alert)        
- * [Turn on/off scale fix](Scale-fix)            
- * [Show Risk Reward](Show-RR)     
+ * [Turn on/off scale fix](Scale-fix)               
 
 **Quản trị vốn:**  
   *  [Vào lệnh](Vào-lệnh)
