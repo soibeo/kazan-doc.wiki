@@ -11,6 +11,7 @@
 
 **Quản trị vốn:**  
   *  [Vào lệnh](Vào-lệnh)
-  *  Spread order
+  *  [Quản trị vốn](Quản-trị-vốn)
+  *  [Spread order](Spread-order)
 
 Ngoài ra kazan còn support việc tương tác tới những user khác, chi tiết tại đây
