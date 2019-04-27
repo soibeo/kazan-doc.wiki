@@ -11,3 +11,7 @@ Mặc định khi mở ra chế độ vào lệnh là chế độ vào cho lện
 **Lệnh pending:**    
 - Với lệnh BUY: kazan sẽ sử dụng cạnh dưới của hình chữ nhật làm điểm stoploss, cạnh dưới làm điểm entry           
 - Với lệnh SELL: kazan sẽ sử dụng cạnh trên của hình chữ nhật làm điểm stoploss, cạnh trên làm điểm entry    
+
+**Note:**     
+- Kazan sẽ vào lệnh dựa trên hình chữ nhật. Nếu có nhiều hơn 1 hình chữ nhật kazan sẽ hiểu bạn muốn vào 2 lệnh cùng với 1 khối lượng bạn yêu cầu.      
+- Mỗi hình chữ nhật chỉ sử dụng để vào lệnh 1 lần. Nếu muốn vào lại hãy nhấn phím "RR"       
