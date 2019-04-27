@@ -31,3 +31,11 @@ Chi tiết cách vào lệnh ở dưới đây
 
 Tùy vào nhu cầu sử dụng mà bạn có thể chọn 1 trong 2 chế độ này. Ngoài ra dựa   vào khối lượng bạn đã lựa chọn. Bạn có thể chia nhỏ lệnh của mình ra cho tiện việc quản trị. Chúng tôi hỗ trợ chia nhỏ lên tới tôi đa 3 lệnh.
 
+Nếu bạn hoạt động dưới dạng team lead hoặc muốn quản lý học viên của mình. Bắt buộc khi vào lệnh phải gửi lệnh lên nhóm.  Bạn có thể sử dụng tính năng alert khi vào lệnh với những config như sau:   
+| Config              | Alert Order Config                                                                                                                                    |
+|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| alertWhenSendOrder  | Khi vào lệnh sẽ hiển thị thông báo trên màn hình mt4 dưới dạng alert                                                                                  |
+| alertGroupSendOrder | Thông báo cho nhóm khi vào lệnh. Nếu bạn không bật mode này từ trước mà muốn alert cho nhóm khi vào lệnh thì hãy sử dụng phóm tắt CTR+3               |
+| showGroupsWhenEntry | Nếu bạn luôn có nhu cầu gửi cho nhiều hơn 1 nhóm bạn có thể bật mode này lên. Trong trạng thái bình thường bạn có thể tắt bật việc này với mode CTR+3 |
+| alertImageWithOrder | Gửi alert cùng với ảnh. Hãy chú ý việc này sẽ làm việc gửi order nặng hơn và có khả năng hiển thị khối lượng giao dịch của bạn                        |
+
