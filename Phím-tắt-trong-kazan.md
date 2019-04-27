@@ -4,7 +4,7 @@
 | hotKeyForMoveSL    | Bật tắt việc sử dụng hotkey move SL CTR+6                                                         |
 | showHotKey         | Hiển thị hotkey lên màn hình                                                                      |
 
-Chúng tôi sử dụng các hotkey để làm gọn giao dinej
+Chúng tôi sử dụng các hotkey để làm gọn giao diện tương tác và sử dụng kazan. Với một vài hệ điều hành việc sử dụng phím tắt không có thuận lợi bạn có thể tắt tùy chọn này đi ở tùy chọn **UsingHotKey** hoặc show nó lên màn hình bằng tùy chọn **showHotKey**         
 
 Các phím tắt trong kazan:       
 
