@@ -1,4 +1,9 @@
 
+| Config             | Description                                                                                       |
+|--------------------|---------------------------------------------------------------------------------------------------|
+| riskReward         | Tỉ lệ risk/Reward khi vào lệnh với mode regtangle                                                 |
+
+
 Để thực hiện vẽ bằng hình chữ nhật bạn cần vẽ tối thiểu một hình chữ nhật và chọn chế độ vào lệnh.       
 
 **Lệnh market:**    
