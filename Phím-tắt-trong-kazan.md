@@ -1,3 +1,11 @@
+| Config             | Description                                                                                       |
+|--------------------|---------------------------------------------------------------------------------------------------|
+| UsingHotKey        | Bật tắt việc sử dụng hotkey                                                                       |
+| hotKeyForMoveSL    | Bật tắt việc sử dụng hotkey move SL CTR+6                                                         |
+| showHotKey         | Hiển thị hotkey lên màn hình                                                                      |
+
+Chúng tôi sử dụng các hotkey để làm gọn giao dinej
+
 Các phím tắt trong kazan:       
 
 CTR+Q: [Scale fix](Scale-fix)     
