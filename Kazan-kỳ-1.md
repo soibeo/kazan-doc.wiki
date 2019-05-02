@@ -8,7 +8,7 @@ Sau một thời gian, mình có cho ra đời một vài indicator và exper ad
 - hơn 80 tính năng(chia làm 3 nhóm chính)       
 - 46 phím tương tác và hiển thị       
 - 11 phím tắt       
-- 71 config tùy chọn       
+- 71 tùy chọn setup ban đầu giúp bạn custom kazan theo ý muốn       
 
 Những tính năng của Kazan chủ yếu viết dựa trên 3 nền tảng của việc giao dịch       
 1) Phân tích kỹ thuật         
