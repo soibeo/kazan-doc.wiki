@@ -6,11 +6,10 @@
 
 **Phân tích kỹ thuật:**   
  *  [Alert](Alert)        
- * [Turn on/off scale fix](Scale-fix)               
+ * [Turn on/off scale fix](Scale-fix)      
+ * Tương tác với những user khác         
 
 **Quản trị vốn:**  
   *  [Vào lệnh](Vào-lệnh)
   *  [Quản trị vốn](Quản-trị-vốn)
   *  [Spread order](Spread-order)
-
-Ngoài ra kazan còn support việc tương tác tới những user khác, chi tiết tại [đây](Tương-tác)
