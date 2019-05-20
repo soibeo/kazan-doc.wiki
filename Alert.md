@@ -28,7 +28,7 @@ Dựa vào nhu cầu ấy chúng tôi đưa ra 2 hình thức alert với phươ
 | alertSchedule      |  Hiển thị mặc định lúc mở chế độ alert ra có chọn alert Schedule hay không.   Bạn có thể chọn lại ở trên giao diện |
 | scheduleAlertMode  | BEFORE_CLOSE_CANDLE/AFTER_CLOSE_CANDLE  chọn báo trước khi đóng nến hay sau khi đóng nến                             |
 | minutesFromClose   | Thời gian báo cách thời điểm đóng nến                                                                                |
-
+**Note:** Chỉ sử dụng mode này từ timeframe M15 trở lên
 
 **Alert khi chạm vào line hoặc trend:**    
 
@@ -36,7 +36,7 @@ Dựa vào nhu cầu ấy chúng tôi đưa ra 2 hình thức alert với phươ
 |--------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | alertTouch         |  Hiển thị mặc định lúc mở chế độ alert ra có chọn alert Touch hay không.   Bạn có thể chọn lại khi trên giao diện                        |
 | touchAlertMode     | ONE_PER_LINE/FOR_EACH_TOUCH Mỗi line sẽ chỉ báo một lần hay mỗi lần chạm vào line đều báo lại                                            |
-| minutesReAlert     | Với chế độ FOR_EACH_TOUCH  để tránh việc alert lặp lại liên tục chúng tôi để một tham số để sau khoảng thời gian này kazan mới alert lại |
+| minutesReAlert     | Với chế độ FOR_EACH_TOUCH  để tránh việc alert lặp lại liên tục chúng tôi để một tham số để sau khoảng thời gian này kazan mới alert lại. Thời gian nhỏ nhất config là 15 phút báo 1 lần |
 | pipFromLine        | Cách bao nhiêu pip thì sẽ alert                                                                                                          |
 
 **Note:** 
