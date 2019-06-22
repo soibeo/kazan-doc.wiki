@@ -10,7 +10,7 @@ Bước 3: Chọn phần mềm Metatrader và nhấn "Install"
 ![Choose mt4](https://i.imgur.com/1awwyc3.png)   
 **Note:** Nếu metatrader bạn muốn cài đặt không thể tìm thấy. Bạn có thể điền đường dẫn muốn cài đặt vào 2 ô phía bên dưới và nhấn install      
 Sau khi có thông báo cài đặt hoàn thành bạn có thể tới bước tiếp theo để tiến hành sử dụng kazan ở metatrader4     
-[Add kazan vào mt4](Hướng-dẫn-add-kazan-vào-MT4)
+
 
 
 
