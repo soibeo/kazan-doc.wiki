@@ -24,4 +24,7 @@ Chọn Ở tab "Input", điền những thông tin cần sử dụng để confi
 - Điền email và MT4 password mà bạn đã đăng ký.     
 - Điền group mà bạn muốn tương tác     
 
+Quay lại
+
+Tiếp
 
