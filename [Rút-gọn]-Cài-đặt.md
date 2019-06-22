@@ -13,5 +13,9 @@ Sau khi có thông báo cài đặt hoàn thành bạn có thể tới bước t
 [Add kazan vào mt4](Hướng-dẫn-add-kazan-vào-MT4)
 
 
-Quay lại                                                               Tiếp          
-[Hướng dẫn sử dụng]([Rút-gọn]-Hướng-dẫn-sử-dụng)                                                      Add kazan vào MT4
+
+Quay lại                                                               
+[Hướng dẫn sử dụng]([Rút-gọn]-Hướng-dẫn-sử-dụng)         
+               
+Tiếp                              
+Add kazan vào MT4                    
