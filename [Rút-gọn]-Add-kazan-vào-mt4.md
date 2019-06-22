@@ -2,13 +2,13 @@
 
 Sau khi cài đặt xong ở bước 1, bạn có thể bắt đầu add kazan vào mt4 để sử dụng.
 
-Việc add kazan vào sử dụng gồm 3 phần:     
-**1. Add kazan vào chart**        
+Việc add kazan vào sử dụng gồm 3 bước:     
+**Bước 1: Add kazan vào chart**        
 
 ![Attach to chart](https://i.imgur.com/KeAEGLC.png)               
 **Note:** Sau khi cài đặt xong nếu không thấy kazan ở thư mục Expert, bạn có thể chọn refresh để update lại thư mục Expert. 
 
-**2. Chỉnh config**        
+**Bước 2: Chỉnh config**        
 Để kazan có thể gọi ra bên ngoài cho tính năng tương tác và alert, bạn cần cho phép việc này.
 
 Chọn "Tool" ==> "Option" ==> "Expert Adviser" ==> Chọn allow webrequest và add những links sau:
@@ -16,7 +16,7 @@ Chọn "Tool" ==> "Option" ==> "Expert Adviser" ==> Chọn allow webrequest và 
 ![Allow web request](https://i.imgur.com/M8qafR5.png)          
 http://api.kazantrading.com  
 
-**3. Điền thông tin cá nhân đã đăng ký**            
+**Bước 3: Điền thông tin cá nhân đã đăng ký**            
 "Click chuột phải"  ==> Chọn "Expert Adviser" ==> Chọn "Properties"     
 ( Bạn có thể sử dụng phím tắt **F7** để mở phần này)    
 ![Add email](https://i.imgur.com/0k5WtAo.png)          
@@ -24,7 +24,9 @@ Chọn Ở tab "Input", điền những thông tin cần sử dụng để confi
 - Điền email và MT4 password mà bạn đã đăng ký.     
 - Điền group mà bạn muốn tương tác     
 
-Quay lại
+Quay lại        
+[Cài đặt]([Rút-gọn]-Cài-đặt)
 
-Tiếp
+Tiếp        
+[Các tính năng của kazan]([Rút-gọn]-Các-tính-năng-của-kazan)
 
