@@ -7,5 +7,5 @@
 
 
 
-                                                                                  Tiếp          
-                                                                                  Download và cài đặt
+                                                                       Tiếp          
+                                                                       Download và cài đặt
