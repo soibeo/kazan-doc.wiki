@@ -8,5 +8,5 @@
 
 
 
-                                                                       Tiếp          
-                                                                       [Download và cài đặt]([Rút-gọn]-Cài-đặt)
+Tiếp          
+[Download và cài đặt]([Rút-gọn]-Cài-đặt)
